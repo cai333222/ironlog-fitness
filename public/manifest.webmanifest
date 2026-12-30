@@ -1,0 +1,26 @@
+{
+  "name": "铁馆日志 · IronLog 极简健身统计",
+  "short_name": "铁馆日志",
+  "description": "极简黑白灰高级感力量训练记录、动作组数统计、人体肌群分析与科学建议。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F6F7",
+  "theme_color": "#F6F6F7",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
